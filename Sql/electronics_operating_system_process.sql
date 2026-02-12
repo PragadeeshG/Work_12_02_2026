@@ -1,0 +1,15 @@
+create table if not exists electronics_operating_system_process(
+process_id bigint not null,
+os_id bigint null,
+process_name varchar(255) null,
+process_type varchar(255) null,
+process_priority varchar(255) null,
+cpu_usage_percentage bigint null,
+memory_usage_mb bigint null,
+thread_count bigint null,
+process_owner varchar(255) null,
+start_time varchar(255) null,
+uptime_seconds bigint null,
+process_state varchar(255) null,
+status varchar(255) null,
+constraint electronics_operating_system_process_pk primary key(process_id));
